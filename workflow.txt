@@ -1,0 +1,22 @@
+- create project
+- import custom package which holds game assets
+- delete sampleScene and create a new scene
+- create a player animated game object from provided player_sprites
+- inspect animation/animator tab
+- import Controller.cs script into player and set key binding
+- attach health script into Player prefab, attach effects such as playerDeathEffect and hitEffects on player
+- import an enemy shooter mob
+- add rigidbody2d and collider for player
+- add shooterController script into player for fire projectiles
+- add player_projectile prefab, turn on player controlled input, set fire button input
+- create projectile_holder empty obj to keep projectiles organized
+- create player_fire_effect prefab, includes timed_object_destroyer script, and audio source
+- add player_fire_effect into player shooting_controller script
+- make player game obj into a prefab for later use
+- import the camera prefab
+- keep in mind its a 3d environment and z-index matters
+- in camera controller script set target to player, cam movement to free so it follows the player, and input to mouse position
+- import background sprites to the scene
+- import wall and corner prefabs to the scene
+- import gameManager and UIManager prefab into the scene
+- create a ui/canvas game object

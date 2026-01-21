@@ -20,3 +20,40 @@
 - import wall and corner prefabs to the scene
 - import gameManager and UIManager prefab into the scene
 - create a ui/canvas game object
+- add ui element TextMeshPro into the canva for score and high score
+- create a textmeshpro font asset to use the custom font
+- set the font asset for score/high score to the custom font 
+- attach score display script 
+- add an image elemnent which is the pause screen, set the source img to uiBackdrop
+	- add title to it, set the font
+	- add unpause button, set the source img and text, change transition to sprite swap and set the sprites 
+		- add onClick event and set the obj to UIManager, then select uiTogglePause
+		- add the highlight fix script
+	- add the ui page script and set default selected to unpause button
+- in UIManager, add Esc button in input actions for pause
+- deselect pause screen component to not show by default
+- for responsive ui, set up the anchor points
+- Add GameOverScreen, LevelVictoryScreen prefabs into the canvas, set fonts
+- in UIManager add the other 2 pages
+- in GameManager set the game victory and game over page index.
+- create a new MainMenu scene, add both Level1 and MainMenu scene in build settings
+- import more enemies to make the game loop functional and rename canvas then save it as a prefab
+- add MainMenuMusic game obj in MainMenu scene
+- add audio source component in that and set the music
+- same for level1 scene
+- turn on level2 in MainMenu > MainMenuCanvas > LevelSelect > LevelTwoButton
+- duplicate level1 and make it level2, add the scene to build settings
+- set nextbutton in InGameUI from MainMenu to Level2
+
+
+
+
+
+
+
+
+
+
+
+
+
